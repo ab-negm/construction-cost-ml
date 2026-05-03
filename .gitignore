@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+model/cost_model.pkl
+model/feature_importance.png
+data/projects.csv
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
